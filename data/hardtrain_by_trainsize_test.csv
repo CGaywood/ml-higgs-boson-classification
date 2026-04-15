@@ -1,0 +1,3 @@
+,Training sample size,Test sample size,Iterations,Training accuracy,Test accuracy,Training time,AUC
+0,250,500,50,0.576,0.532,220.5698266029358,0.5313350150863134
+1,500,500,50,0.556,0.49,426.4501461982727,0.48194985230934473

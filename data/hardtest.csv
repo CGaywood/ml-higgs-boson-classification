@@ -1,0 +1,4 @@
+,Training sample size,Test sample size,Iterations,Train accuracy,Test accuracy,Training time
+0,50,50,100,0.5,0.54,78.24712467193604
+1,100,50,100,0.59,0.46,140.90550804138184
+2,150,50,100,0.6,0.42,209.75754475593567
